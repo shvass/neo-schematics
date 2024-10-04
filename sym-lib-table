@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "vrc-kicad")(type "KiCad")(uri "${KIPRJMOD}/vrc-kicad.kicad_sym")(options "")(descr ""))
+)
